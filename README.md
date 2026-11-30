@@ -2,6 +2,10 @@
 
 Converts an image into colored ASCII art as SVG, HTML, JSON or plain text.
 
+![A drawing of a poppy next to its colored ASCII version](docs/example.png)
+
+The right side comes from `uv run image-to-ascii docs/poppy.png -o out.json --width 100 --bright-is-dense`, drawn in the Monocraft font on a dark background.
+
 ```bash
 uv run image-to-ascii blue_flower.png -o output/out.json --width 150
 ```
